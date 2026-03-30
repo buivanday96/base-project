@@ -1,0 +1,27 @@
+name: crud_api_paging
+description: >-
+  Feature scaffold: REST CRUD + phân trang (Dio), DataResult/ApiFailure, Notifier list state.
+  Cần project có core/di/core_providers (dioProvider), api_errors, Mason var: name, package_name, rest_path.
+version: 0.1.0+1
+
+environment:
+  mason: ^0.1.0
+
+vars:
+  name:
+    type: string
+    description: >-
+      Tên resource dạng snake_case (vd product -> ProductEntity, product_list_notifier).
+    default: item
+    prompt: Resource name (snake_case)?
+  package_name:
+    type: string
+    description: Giá trị name trong pubspec (import package:...).
+    default: base_project
+    prompt: Package name from pubspec?
+  rest_path:
+    type: string
+    description: >-
+      Đoạn path REST cho collection (vd products -> GET .../products?page=1).
+    default: items
+    prompt: REST collection path (e.g. products)?

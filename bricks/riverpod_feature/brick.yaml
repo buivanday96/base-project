@@ -1,0 +1,14 @@
+name: riverpod_feature
+description: >-
+  Feature scaffold under lib/features/ with Riverpod (Notifier + NotifierProvider, no codegen).
+version: 0.1.0+1
+
+environment:
+  mason: ^0.1.0
+
+vars:
+  name:
+    type: string
+    description: Feature name (e.g. counter, profile). Used for file and class names.
+    default: sample
+    prompt: What is the feature name?

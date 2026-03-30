@@ -1,0 +1,7 @@
+name: dio_api_errors
+description: >-
+  Sealed ApiFailure types and DioExceptionMapper to map Dio errors for repositories/UI.
+version: 0.1.0+1
+
+environment:
+  mason: ^0.1.0

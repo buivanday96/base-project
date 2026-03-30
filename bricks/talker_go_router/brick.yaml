@@ -1,0 +1,16 @@
+name: talker_go_router
+description: >-
+  Talker (logging), TalkerDioLogger on Dio, go_router with routes + TalkerRouteObserver,
+  Riverpod providers for Talker/Dio/GoRouter, TalkerRiverpodObserver in ProviderScope.
+version: 0.1.0+1
+
+environment:
+  mason: ^0.1.0
+
+vars:
+  package_name:
+    type: string
+    description: >-
+      Value of `name:` in pubspec — used in package imports (e.g. base_project).
+    default: base_project
+    prompt: What is the package name from pubspec?

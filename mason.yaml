@@ -1,0 +1,11 @@
+# Register bricks for the Mason CLI. Run `mason get` after cloning.
+# Docs: https://docs.brickhub.dev
+bricks:
+  riverpod_feature:
+    path: bricks/riverpod_feature
+  dio_api_errors:
+    path: bricks/dio_api_errors
+  talker_go_router:
+    path: bricks/talker_go_router
+  crud_api_paging:
+    path: bricks/crud_api_paging
