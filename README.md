@@ -118,6 +118,28 @@ Trong app đã tích hợp:
 - **Dio** inject qua Riverpod: `ref.watch(dioProvider)` (`lib/core/di/core_providers.dart`, factory `lib/core/network/dio_factory.dart`).
 - Log HTTP: interceptor Talker trên cùng instance `appTalker` trong `lib/core/logging/talker_singleton.dart`.
 
+### 5. `screen_state`
+
+Sinh một screen mẫu với các state `Loading`, `Success`, `Error` và nút xử lý (retry). Có thể bật thêm:
+- `refresh()` (tùy chọn bằng flag `with_refresh`)
+- Hiển thị `Error` như `SnackBar` (tùy chọn bằng flag `error_as_snackbar`)
+
+```bash
+mason make screen_state \
+  --name profile \
+  --package_name base_project \
+  -o . --on-conflict overwrite
+```
+
+Sau khi sinh, page sẽ nằm tại `lib/features/<name>/presentation/pages/<name>_page.dart`. Nếu muốn import provider từ `lib/core/di/dependency_injection.dart`, hãy thêm export vào `lib/core/di/providers.dart`:
+```dart
+export 'package:base_project/features/<name>/di/<name>_providers.dart';
+```
+
+Convention của brick này:
+- `NotifierProvider` được khai báo trong `lib/features/<name>/di/<name>_providers.dart`.
+- Class `Notifier` nằm trong `lib/features/<name>/presentation/providers/<name>_notifier.dart`.
+
 ## Gợi ý luồng làm việc
 
 1. `mason get` sau khi pull (đồng bộ brick).

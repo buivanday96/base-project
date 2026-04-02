@@ -66,5 +66,13 @@
 		<string>UIInterfaceOrientationLandscapeLeft</string>
 		<string>UIInterfaceOrientationLandscapeRight</string>
 	</array>
+	<key>NSCameraUsageDescription</key>
+	<string>Cho phép truy cập camera để chụp ảnh và quay video trong ứng dụng.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Cho phép truy cập vị trí khi đang sử dụng ứng dụng để cung cấp các tính năng liên quan đến vị trí.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Cho phép truy cập thư viện ảnh để chọn hoặc tải ảnh lên trong ứng dụng.</string>
+	<key>NSUserNotificationUsageDescription</key>
+	<string>Cho phép gửi thông báo để cập nhật và nhắc nhở khi cần.</string>
 </dict>
 </plist>

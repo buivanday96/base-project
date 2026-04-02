@@ -12,7 +12,7 @@ Standards for code quality, formatting, and generation.
 ## Implementation Guidelines
 
 - **Linter**: Use `analysis_options.yaml`. Enforce `always_use_package_imports` and `require_trailing_commas`.
-- **Formatting**: Use `dart format . --line-length 80`. Run on every commit.
+- **Formatting**: Use `dart format . --line-length 180`. Run on every commit.
 - **DCM**: Use `dart_code_metrics` for complexity checks (Max cyclomatic complexity: 15).
 - **Build Runner**: Always use `--delete-conflicting-outputs` with code generation.
 - **CI Pipeline**: All PRs MUST pass `analyze`, `format`, and `test` steps.

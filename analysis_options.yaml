@@ -1,6 +1,9 @@
 include: package:flutter_lints/flutter.yaml
 
 analyzer:
+
   exclude:
     # Mason templates are Mustache, not valid Dart until `mason make` runs.
     - bricks/**/__brick__/**
+formatter:
+  trailing_commas: preserve

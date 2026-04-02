@@ -9,3 +9,5 @@ bricks:
     path: bricks/talker_go_router
   crud_api_paging:
     path: bricks/crud_api_paging
+  screen_state:
+    path: bricks/screen_state

@@ -1,0 +1,28 @@
+name: screen_state
+description: >-
+  Scaffold một màn hình Riverpod (loading/success/error) theo chuẩn state model + notifier + page.
+version: 0.1.0+1
+environment:
+  mason: ^0.1.0
+
+vars:
+  name:
+    type: string
+    description: Screen name (snake_case).
+    default: sample
+    prompt: Screen name (snake_case)?
+  package_name:
+    type: string
+    description: Giá trị name trong `pubspec.yaml` để dùng trong import package:...
+    default: base_project
+    prompt: Package name from pubspec?
+  with_refresh:
+    type: boolean
+    description: Include `refresh()` in notifier + use it for reload.
+    default: false
+    prompt: Include refresh support?
+  error_as_snackbar:
+    type: boolean
+    description: Show error as SnackBar when state becomes Error.
+    default: false
+    prompt: Show error as SnackBar?

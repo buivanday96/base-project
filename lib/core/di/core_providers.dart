@@ -1,6 +1,8 @@
 import 'package:base_project/core/logging/talker_singleton.dart';
+import 'package:base_project/core/permissions/app_permission_requester.dart';
 import 'package:base_project/core/network/dio_factory.dart';
 import 'package:base_project/core/router/app_router.dart';
+import 'package:base_project/core/services/upload_service.dart';
 import 'package:dio/dio.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -16,3 +18,13 @@ final dioProvider = Provider<Dio>((ref) => createConfiguredDio());
 final appRouterProvider = Provider<GoRouter>((ref) {
   return createAppRouter(talker: appTalker);
 });
+
+/// Xin runtime permissions (camera, location, gallery/photos, notifications, ...).
+final permissionRequesterProvider = Provider<AppPermissionRequester>(
+  (ref) => const AppPermissionRequester(),
+);
+
+/// Upload multipart (retry + progress stream + cancel).
+final uploadServiceProvider = Provider<UploadService>(
+  (ref) => UploadService(ref.watch(dioProvider)),
+);
